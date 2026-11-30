@@ -1,3 +1,7 @@
+body {
+    background-color: #FFF8E7;
+}
+
 #hero {
   background-color: #6B4423;
   color: #FFFFFF;
@@ -12,10 +16,6 @@
     font-size: 1.125rem;
     line-height: 1.6;
 }
-
-#about{}
-
-#schedule{}
 
 #register{
     background-color: #F3E5D0;
@@ -32,10 +32,13 @@ h3 {
     font-style: italic;
 }
 
-p {
+h2 ~ p, footer > p {
     color: #3A2418;
     font-size: 1rem;
     line-height: 1.6;
+}
+header > p {
+    font-weight: bold;
 }
 
 form {
