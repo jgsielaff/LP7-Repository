@@ -8,36 +8,43 @@ body {
   text-align: center;
 }
 
+/* hero section */
 #hero > h1 {
     font-size: 2.5rem;
 }
-
 #hero > p {
     font-size: 1.125rem;
     line-height: 1.6;
 }
 
+/* register section*/
 #register{
     background-color: #F3E5D0;
 }
 
+/* all h2 elements */
 h2 {
     color: #6B4423;
     font-size: 1.8rem;
 }
 
+/* all h3 elements */
 h3 {
     color: #6B4423;
     font-size: 1.3rem;
     font-style: italic;
 }
 
-h2 ~ p, footer > p {
+/* most p elements */
+.text {
     color: #3A2418;
     font-size: 1rem;
     line-height: 1.6;
 }
-header > p {
+
+/* the p element in the header */
+.title {
+    color: #3A2418;
     font-weight: bold;
 }
 
@@ -47,6 +54,20 @@ form {
     border-radius: 8px;
 }
 
+
+/* every a in nav and header */
 a {
     color: #7A3B10;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem 1rem;
 }
